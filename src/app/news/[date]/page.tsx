@@ -20,8 +20,8 @@ export default function NewsDayPage({ params }: NewsDayPageProps) {
       <h1 className="mt-6 text-5xl text-ink sm:text-7xl">News & announcements.</h1>
       <p className="reference-lede">Updates published on {params.date}.</p>
       <div className="mt-12 divide-y divide-[var(--rule)] border-y border-[var(--rule)]">
-        {entries.map((entry, entryIndex) => (
-          <article key={`${entry.title}-${entryIndex}`} className="py-7">
+        {entries.map((entry) => (
+          <article key={entry.slug} id={entry.slug} className="scroll-mt-24 py-7">
             <p className="reference-index">{entry.type ?? "update"}</p>
             <h2 className="mt-3 text-2xl text-ink">{entry.title}</h2>
             <p className="mt-3 max-w-2xl text-sm leading-7 text-[var(--muted)]">{entry.summary}</p>

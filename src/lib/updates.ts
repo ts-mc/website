@@ -10,12 +10,13 @@ export type UpdateRecord = {
   date: string;
   type?: string;
   title: string;
+  slug?: string;
   summary: string;
   description?: string;
   body?: UpdateBodyBlock[];
   href?: string;
   author?: string;
-  links?: { label: string; href: string }[];
+  links?: { label: string; href: string; featured?: boolean }[];
   image?: { src: string; alt: string; width: number; height: number };
 };
 
@@ -25,7 +26,8 @@ function readServerNews(): UpdateRecord[] {
   const content = fs.readFileSync(source, "utf8").trim();
   return content.split(/\r?\n/).flatMap((line) => {
     try {
-      return [JSON.parse(line) as UpdateRecord];
+      const entry = JSON.parse(line) as UpdateRecord & { hasEditedVersion?: boolean };
+      return entry.hasEditedVersion ? [] : [entry];
     } catch {
       return [];
     }
@@ -65,7 +67,16 @@ export function getLogsForDate(date: string) {
 }
 
 export function getNews() {
-  return [...readUpdates("news"), ...readServerNews()].sort((a, b) => b.date.localeCompare(a.date));
+  const entries = [...readUpdates("news"), ...readServerNews()];
+  const used = new Set<string>();
+  return entries.map((entry) => {
+    const base = entry.slug ?? (entry.title.toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "") || "update");
+    let slug = base;
+    let suffix = 2;
+    while (used.has(`${entry.date}/${slug}`)) slug = `${base}-${suffix++}`;
+    used.add(`${entry.date}/${slug}`);
+    return { ...entry, slug };
+  }).sort((a, b) => b.date.localeCompare(a.date));
 }
 
 export function getNewsForDate(date: string) {

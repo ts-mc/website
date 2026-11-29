@@ -1,0 +1,37 @@
+{
+  "date": "2026-11-29",
+  "type": "community",
+  "title": "Mihulish is back online!",
+  "summary": "Hey everyone, thanks for bearing with us while Mihulish was down. You can use the bot again for farm downloads, quick answers, and private support tickets.",
+  "body": [
+    {
+      "type": "paragraph",
+      "text": "If you used to type m.help, use /help or ping @Mihulish to see the command list. You can also put the command right after the ping, like @Mihulish faq."
+    },
+    {
+      "type": "paragraph",
+      "text": "Looking for a farm? Grab the Download Number from the video description and use /dn in the bot commands channel. If you need help from staff, DM Mihulish to open a private ticket. 💖"
+    }
+  ]
+}
+
+{
+  "date": "2026-11-29",
+  "type": "community",
+  "slug": "helper-applications",
+  "title": "Helper applications are open!",
+  "summary": "Enjoy helping players figure out why a farm stopped working? Apply to join the TheySix helper team.",
+  "body": [
+    {
+      "type": "paragraph",
+      "text": "Head to #📝╏applications in the TheySix Discord for application instructions. We’d love to hear which edition you play and what kinds of farm or redstone questions you enjoy answering."
+    }
+  ],
+  "links": [
+    {
+      "featured": true,
+      "label": "Apply on Discord",
+      "href": "https://discord.com/channels/985227944236568606/1138860786152914974"
+    }
+  ]
+}
