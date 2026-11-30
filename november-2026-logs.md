@@ -8,4 +8,4 @@
 [23rd - Schematic viewer performance and fluid improvements](https://theysix.tech/logs/2026-11-23)  
 [24th - Farm pages list every schematic download](https://theysix.tech/logs/2026-11-24)  
 [26th - Run redstone in the schematic preview](https://theysix.tech/logs/2026-11-26)
-[30th - Eight new farm schematics added](https://theysix.tech/logs/2026-11-30)
+[30th - Ten new farm schematics added](https://theysix.tech/logs/2026-11-30)

@@ -1,8 +1,8 @@
 {
   "date": "2026-11-30",
   "type": "archive",
-  "title": "Eight new farm schematics added",
-  "summary": "Litematica downloads are now available for farms 504, 497, 494, 485, 444, 407, 354, and 338.",
+  "title": "Ten new farm schematics added",
+  "summary": "Litematica downloads are now available for farms 539, 537, 504, 497, 494, 485, 444, 407, 354, and 338.",
   "body": [
     {
       "type": "paragraph",
@@ -10,6 +10,8 @@
     }
   ],
   "links": [
+    { "label": "Farm 539 schematic", "href": "/dn/539" },
+    { "label": "Farm 537 schematic", "href": "/dn/537" },
     { "label": "Farm 504 schematic", "href": "/dn/504" },
     { "label": "Farm 497 schematic", "href": "/dn/497" },
     { "label": "Farm 494 schematic", "href": "/dn/494" },
