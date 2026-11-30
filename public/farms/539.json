@@ -2,9 +2,9 @@
   "id": "539",
   "dn": "539",
   "category": "java",
-  "title": "TheySix Farm 539",
+  "title": "+1,200 in 60 Seconds! BEST IRON Farm in Minecraft 1.21/26.4+",
   "farmType": "Iron",
-  "description": "TheySix Farm 539. TheySix farm archive entry.",
+  "description": "A TheySix iron tutorial for Minecraft 1.21+.",
   "worldDownloadUrl": "https://www.mediafire.com/file_premium/2h3bw1nn3d7n6id/TheySix_-_ICF_IF_V2.zip/file",
   "youtubeUrl": "https://youtu.be/I159ffJ5xqw",
   "version": "1.21+",
@@ -13,12 +13,14 @@
     "Java"
   ],
   "author": "TheySix",
-  "date": "",
+  "date": "2026-11-23T13:29:57+00:00",
   "featured": false,
   "views": 0,
   "materials": [],
   "feedOrder": 556,
-  "schematicUrls": [],
+  "schematicUrls": [
+    "https://www.mediafire.com/file/qc8mvcsvb5h3vwh/ICF+IF+V2.litematic/file"
+  ],
   "detailedDescription": "",
   "communityNotes": []
 }
