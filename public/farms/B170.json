@@ -27,5 +27,20 @@
   "creatorName": "TheySixMC",
   "latestVersion": "26.4",
   "schematicUrls": [],
-  "communityNotes": []
+  "communityNotes": [
+    {
+      "videoId": "1seXWrHy3aQ",
+      "commentId": "UgzRMyj8REhZshZYg9F4AaABAg",
+      "author": "TheySix",
+      "text": "The trident can be replaced with magma blocks or a campfire, according to the creator.",
+      "approvedAt": "2026-11-30"
+    },
+    {
+      "videoId": "1seXWrHy3aQ",
+      "commentId": "UgwZVyiDTtj-NSavDHF4AaABAg",
+      "author": "TheySix",
+      "text": "Nearby caves can affect rates. Check the world simulation distance when choosing the build location.",
+      "approvedAt": "2026-11-30"
+    }
+  ]
 }

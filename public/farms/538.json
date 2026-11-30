@@ -22,5 +22,20 @@
     "https://www.mediafire.com/file/dnz9340kzcp77dc/MF+CXV3.litematic/file"
   ],
   "detailedDescription": "",
-  "communityNotes": []
+  "communityNotes": [
+    {
+      "videoId": "Qv5Pjo_OEgU",
+      "commentId": "UgwbQSlbJBUkgqfw-l14AaABAg",
+      "author": "YouTube viewer",
+      "text": "If creepers spawn but do not enter the chamber, one viewer reported that adding cats in the corners helped. This is a viewer report, not a confirmed requirement.",
+      "approvedAt": "2026-11-30"
+    },
+    {
+      "videoId": "Qv5Pjo_OEgU",
+      "commentId": "UgwOqrUfOsAqxE4N2YJ4AaABAg",
+      "author": "TheySix",
+      "text": "The creator confirmed that a single-floor version can be built.",
+      "approvedAt": "2026-11-30"
+    }
+  ]
 }
