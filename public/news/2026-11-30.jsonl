@@ -1,0 +1,62 @@
+{
+  "date": "2026-11-30",
+  "type": "event",
+  "slug": "theysix-events-xmas-edition",
+  "title": "TheySix Events: Xmas Edition 🎄",
+  "summary": "A month of Christmas challenges is coming to TheySix! Our planned December 1–25 event brings daily advent progress, voting, King of the Hill, an ice dungeon, and a present hunt planned for Christmas Eve.",
+  "body": [
+    {
+      "type": "paragraph",
+      "text": "Hey everyone! We’re getting TheySix Events ready for Christmas, with five ways to compete throughout December. Final setup and in-game checks are still underway; we’ll confirm when each activity is ready to play."
+    },
+    {
+      "type": "list",
+      "items": [
+        "Advent: spend an hour actively playing each day from December 1–25 to earn daily rewards and work towards the advent standings.",
+        "Voting: support the server during December 1–25 and compete on the voting leaderboard.",
+        "King of the Hill: hold the winter lobby hill uncontested to build your score.",
+        "Ice dungeon: survive waves of enemies and climb the dungeon leaderboard.",
+        "Present hunt: planned to open on December 24. We’re choosing a replacement map after finding a problem with the original hunt world, so this activity is still subject to the new map passing testing."
+      ]
+    },
+    {
+      "type": "paragraph",
+      "text": "We’ve created a special Xmas role for up to 15 different winners: five from the present hunt, three from the ice dungeon, three from voting, three from advent, and one from King of the Hill. If someone qualifies in more than one category, their later place rolls down to the next eligible player, in that order. Staff will review eligibility and Discord accounts before awarding the role; unfilled places remain vacant if there are not enough eligible players."
+    },
+    {
+      "type": "paragraph",
+      "text": "The competition is planned to run through December 25, ending at midnight as December 26 begins, in Europe/Bucharest time. Once activities are ready, use /xmas in game to get started."
+    },
+    {
+      "type": "paragraph",
+      "text": "Discord notice: TheySixSRV is unavailable from December 1 because of a reported Discord intent issue. Please don’t rely on the bot for chat bridging or account-linking support while it is unavailable. If you need help confirming your account for a winner role, contact staff; awards will be reviewed manually."
+    },
+    {
+      "type": "paragraph",
+      "text": "Join on Java at play.theysix.tech, or Bedrock at bedrock.theysix.tech, port 25832. Bring your friends, pick your challenges, and we’ll see you in the snow! 🎁"
+    }
+  ]
+}
+{
+  "date": "2026-11-30",
+  "type": "community",
+  "slug": "farm-schematic-downloads-november-30",
+  "title": "Eight new farm schematics added",
+  "summary": "Download schematics for farms 504, 497, 494, 485, 444, 407, 354, and 338 from their farm pages.",
+  "body": [
+    {
+      "type": "paragraph",
+      "text": "New Litematica schematic downloads are available for eight farms. Open each farm page in the archive and use its schematic download link."
+    }
+  ],
+  "links": [
+    { "label": "Farm 504 schematic", "href": "https://www.mediafire.com/file/k5a4oy8ge1soqnu/CFX+RTX+V2.litematic/file" },
+    { "label": "Farm 497 schematic", "href": "https://www.mediafire.com/file/0dqs1n5evb6pfv7/IF+V3RTX.litematic/file" },
+    { "label": "Farm 494 schematic", "href": "https://www.mediafire.com/file/yjq212wbti0o0hn/XxV+HRX+SF+V1.litematic/file" },
+    { "label": "Farm 485 schematic", "href": "https://www.mediafire.com/file/g695wn33vj06lz1/NNSF+V1.litematic/file" },
+    { "label": "Farm 444 schematic", "href": "https://www.mediafire.com/file/ps7gzm15b52ycbs/SG+SCF+V1.litematic/file" },
+    { "label": "Farm 407 schematic", "href": "https://www.mediafire.com/file/g7w4eup4baz2zii/PRB+SLIME+FARM+V1.litematic/file" },
+    { "label": "Farm 354 schematic", "href": "https://www.mediafire.com/file/z529en4sanm2eke/HYNX+Smelter+V1.litematic/file" },
+    { "label": "Farm 338 schematic", "href": "https://www.mediafire.com/file/caq32a9mskphfmp/NXG+Obsidian+Farm.litematic/file" }
+  ]
+}
