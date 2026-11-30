@@ -4,11 +4,13 @@
   "category": "java",
   "title": "+1,200 in 60 Seconds! BEST IRON Farm in Minecraft 1.21/26.4+",
   "farmType": "Iron",
-  "description": "A TheySix iron tutorial for Minecraft 1.21+.",
+  "description": "A compact, fully automatic Java iron farm that uses villagers and an iron golem collection chamber. The tutorial shows a single module and how to expand it; TheySix reports about 331 to 1,227 iron per hour depending on the number of layers.",
   "worldDownloadUrl": "https://www.mediafire.com/file_premium/2h3bw1nn3d7n6id/TheySix_-_ICF_IF_V2.zip/file",
   "youtubeUrl": "https://youtu.be/I159ffJ5xqw",
   "version": "1.21+",
-  "rates": "",
+  "rates": "331–1,227 iron/hour, depending on layers",
+  "gameMode": "Survival",
+  "worldVersion": "26.4",
   "tags": [
     "Java"
   ],
@@ -16,11 +18,30 @@
   "date": "2026-11-23T13:29:57+00:00",
   "featured": false,
   "views": 0,
-  "materials": [],
+  "materials": [
+    { "name": "dirt", "count": 32 },
+    { "name": "fence", "count": 2 },
+    { "name": "bed", "count": 3 },
+    { "name": "water bucket", "count": 2 },
+    { "name": "lava bucket", "count": 1 },
+    { "name": "boat", "count": 1 },
+    { "name": "cobblestone slab", "count": 7 },
+    { "name": "trapdoor", "count": 4 },
+    { "name": "chest", "count": 2 },
+    { "name": "hopper", "count": 1 }
+  ],
   "feedOrder": 556,
   "schematicUrls": [
     "https://www.mediafire.com/file/qc8mvcsvb5h3vwh/ICF+IF+V2.litematic/file"
   ],
-  "detailedDescription": "",
-  "communityNotes": []
+  "detailedDescription": "Java Edition only. Fully automatic. The tutorial shows the material list at 0:00, farm location at 0:22, chamber at 0:50, build at 2:13, and operation and rates at 3:49. A single module needs about 21 × 20 blocks of space; allow about 25 × 25 for expansion. Stay near the farm while it runs, or keep its chunks loaded.",
+  "communityNotes": [
+    {
+      "videoId": "I159ffJ5xqw",
+      "commentId": "Ugwfzr15z23_hWNPLZd4AaABAg",
+      "author": "YouTube viewer",
+      "text": "A viewer reported villagers suffocating in the dirt above the beds. Check their clearance and placement against the video before enclosing them; the comment has no confirmed fix yet.",
+      "approvedAt": "2026-11-30"
+    }
+  ]
 }

@@ -4,11 +4,13 @@
   "category": "java",
   "title": "113 Levels in 30 Seconds! INSANE XP Farm for Minecraft 1.21/26.4+!",
   "farmType": "Other",
-  "description": "In this Tutorial, I Will Show you how to build this new XP farm in just 3 minutes. This XP farm can produce 31-70 levels per minute, depending on your setup, making it the best XP farm. This farm uses new tech that relies on only a single sand block and water, making it unique. It is cheap and simple to build, and it costs almost nothing in Minecraft!",
+  "description": "A fully automatic Java XP farm built around armadillos, a zombie, an armor stand, and splash potions of Infestation. Start with one core and expand the setup for more XP; TheySix reports 37, 65, or 113 levels depending on farm size.",
   "worldDownloadUrl": "https://www.mediafire.com/file/4bdaibuem2y15p6/TheySix+-+XP+MXP+V2.zip/file",
   "youtubeUrl": "https://youtu.be/F1vbK4RxMH0",
   "version": "1.21+",
-  "rates": "",
+  "rates": "37 / 65 / 113 XP levels, depending on farm size",
+  "gameMode": "Survival",
+  "worldVersion": "26.4",
   "tags": [
     "Java"
   ],
@@ -16,12 +18,49 @@
   "date": "2026-11-06T13:10:24+00:00",
   "featured": false,
   "views": 0,
-  "materials": [],
+  "materials": [
+    { "name": "chest", "count": 1 },
+    { "name": "boat", "count": 2 },
+    { "name": "composter", "count": 1 },
+    { "name": "fence", "count": 1 },
+    { "name": "glass block", "count": 7 },
+    { "name": "spider eye", "count": 28 },
+    { "name": "fence gate", "count": 4 },
+    { "name": "dirt", "count": 32 },
+    { "name": "sand", "count": 1 },
+    { "name": "lead", "count": 1 },
+    { "name": "armor stand", "count": 1 },
+    { "name": "water bucket", "count": 2 },
+    { "name": "trapdoor", "count": 1 },
+    { "name": "stair", "count": 8 }
+  ],
   "feedOrder": 2,
   "detailedDescription": "🧱 Farm Performance : XP LEVELS 37 / 65 / 113 (TESTED RATE) Depending on your farm size!\n\n🔨 Farm Mode : Fully Automatic\n\n✨ Versions : 1.21 - 1.21.1 - 1.21.2 - 1.21.3 - 1.21.4 - 1.21.5 - 1.21.6 - 1.21.7 - 1.21.8 - 1.21.9 - 1.21.10 - 1.21.11 - 26.0 - 26.1 - 26.2 - 26.3 - 26.4 - 26.5 - 26.* (ALL Sub Versions are supported )\n\n💻 Platforms : Java Edition ✅ | Bedrock Edition ❌\n\n\n💌 Farm BY :  @TheySix @TheySixMinecraftJava",
   "latestVersion": "26.5",
   "schematicUrls": [
     "https://www.mediafire.com/file/we8azlej9adjg59/XP+MXP+V2.litematic/file"
   ],
-  "communityNotes": []
+  "communityNotes": [
+    {
+      "videoId": "F1vbK4RxMH0",
+      "commentId": "UgzLODA8oJYfMW72ONx4AaABAg",
+      "author": "TheySix",
+      "text": "If the armor stand keeps breaking, do not use a weapon with Fire Aspect or Knockback. The video also covers this at 5:41.",
+      "approvedAt": "2026-11-30"
+    },
+    {
+      "videoId": "F1vbK4RxMH0",
+      "commentId": "UgzZhR1tWKWgsd9MgkF4AaABAg",
+      "author": "YouTube viewer",
+      "text": "A viewer found that the armadillos need to curl up before placing sand above them. Put the zombie in position first so they do not suffocate.",
+      "approvedAt": "2026-11-30"
+    },
+    {
+      "videoId": "F1vbK4RxMH0",
+      "commentId": "UgwF7uiG4D3mo2Heb8F4AaABAg",
+      "author": "YouTube viewer",
+      "text": "For multiple cores, breed the armadillos together before moving them into groups of 18. This avoids restarting breeding from only two animals for each core.",
+      "approvedAt": "2026-11-30"
+    }
+  ]
 }
