@@ -49,6 +49,15 @@ export default function LogDayPage({ params }: LogDayPageProps) {
               }
               return null;
             })}
+            {entry.links?.length ? (
+              <div className="mt-4 flex flex-wrap gap-x-5 gap-y-2">
+                {entry.links.map((link) => (
+                  <a key={link.href} href={link.href} className="text-sm font-semibold text-[var(--portal)] hover:underline">
+                    {link.label} ↗
+                  </a>
+                ))}
+              </div>
+            ) : null}
           </article>
         ))}
       </div>

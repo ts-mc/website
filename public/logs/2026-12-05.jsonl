@@ -1,0 +1,15 @@
+{
+  "date": "2026-12-05",
+  "type": "archive",
+  "title": "Two XP farms added to the archive",
+  "summary": "The archive now includes Java XP farm 540 and Bedrock XP farm B173.",
+  "body": [
+    {
+      "type": "paragraph",
+      "text": "Farm 540 includes its tutorial and world download. B173 has a preview entry with its tutorial and world link; the farm record marks it as not yet released."
+    }
+  ],
+  "links": [
+    { "label": "View commit", "href": "https://github.com/ts-mc/website/commit/9c07caa72afc2fa658337c6339bf879661ce8cf1" }
+  ]
+}

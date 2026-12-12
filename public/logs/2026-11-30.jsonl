@@ -22,3 +22,21 @@
     { "label": "Farm 338 schematic", "href": "/dn/338" }
   ]
 }
+
+{
+  "date": "2026-11-30",
+  "type": "archive",
+  "title": "Farm details and community tips expanded",
+  "summary": "Farms 537 and 539 gained clearer build details, rates, and material lists. New community notes help troubleshoot farms 532, 536, 537, 538, 539, and B170.",
+  "body": [
+    {
+      "type": "paragraph",
+      "text": "The notes cover armadillo positioning and armor stand issues for XP farms, supported tree types and TNT alignment for the wood farm, and practical checks for the creeper, iron, and Bedrock XP farms. Viewer reports are identified as such where a fix is unconfirmed."
+    }
+  ],
+  "links": [
+    { "label": "Farm detail commit", "href": "https://github.com/ts-mc/website/commit/2a843089154c23fafc5e8fc908c169f63e3ff16b" },
+    { "label": "Community notes commit", "href": "https://github.com/ts-mc/website/commit/feee4ebb4fe6c30b05407a2ad8ab7d2d496e04ed" },
+    { "label": "Farm 532 tips commit", "href": "https://github.com/ts-mc/website/commit/fc2cd9cd32b6a7ce5ddad43c6091be4cc9638458" }
+  ]
+}

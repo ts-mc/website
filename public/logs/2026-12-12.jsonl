@@ -1,0 +1,19 @@
+{
+  "date": "2026-12-12",
+  "type": "update",
+  "title": "Ticket notifications and closed ticket controls",
+  "summary": "Opening a ticket now pings the Helpers and Mods roles instead of an individual staff member. Closed ticket embeds now include Delete beside Reopen.",
+  "body": [
+    {
+      "type": "paragraph",
+      "text": "New tickets ping the Helpers role (1106016520762572852) and Mods role (985228926332829706) instead of an individual staff member."
+    },
+    {
+      "type": "paragraph",
+      "text": "After a ticket is closed with the Close button or /close, the embed includes a Delete button beside Reopen."
+    }
+  ],
+  "links": [
+    { "label": "View commit 1ff0098", "href": "https://github.com/ro-mihaiu/mihulish/commit/1ff0098" }
+  ]
+}
