@@ -1,0 +1,19 @@
+{
+  "date": "2026-12-20",
+  "type": "news",
+  "title": "Mihulish v1.17.2 improves iron farm troubleshooting",
+  "summary": "Mihulish now gives more accurate Bedrock iron farm troubleshooting through /ask and stops unrelated casual chat with a local scope check before it reaches the AI.",
+  "description": "Use /ask for Bedrock iron farm troubleshooting that checks the village, beds, villager work, golem spawn area, and simulation distance.",
+  "body": [
+    {
+      "type": "paragraph",
+      "text": "Mihulish v1.17.2 improves Bedrock iron farm troubleshooting in /ask. It no longer suggests a zombie or a night cycle. Instead, it checks the village requirements, linked beds, whether villagers have worked recently, the golem spawn area, and simulation distance."
+    },
+    {
+      "type": "paragraph",
+      "text": "Unrelated casual chat is now stopped by a local scope check before it reaches the AI. Mihulish responds when you use its commands, including /ask; it does not automatically reply to ordinary chat."
+    }
+  ],
+  "links": [],
+  "author": "Mihai, Manager"
+}
